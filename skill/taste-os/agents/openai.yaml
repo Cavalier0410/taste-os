@@ -1,0 +1,3 @@
+display_name: TasteOS
+short_description: Learn and apply AI output taste.
+default_prompt: Use TasteOS to apply my confirmed writing and Skill-output preferences, or to propose a new taste rule after repeated similar corrections.
