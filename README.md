@@ -1,6 +1,8 @@
 # TasteOS
 
-TasteOS gives AI agents a taste layer.
+[Chinese (Simplified)](README.zh-CN.md)
+
+TasteOS is a taste layer for AI agents.
 
 It turns repeated writing and Skill-output corrections into auditable style constraints, then applies confirmed constraints to future outputs. It is designed for people who keep rewriting generic AI answers until they finally match a preferred tone, structure, density, or diagnostic style.
 
